@@ -118,3 +118,7 @@ async def download_full():
         media_type="text/csv",
         headers={"Content-Disposition": "attachment; filename=full_analysis.csv"},
     )
+
+@app.get("/")
+def root():
+    return {"status": "FraudShield API running", "docs": "/docs"}
